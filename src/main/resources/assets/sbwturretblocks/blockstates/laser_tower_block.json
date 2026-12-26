@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,active=false": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=north,active=true": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=east,active=false": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=east,active=true": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=south,active=false": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=south,active=true": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=west,active=false": {
+      "model": "sbwturretblocks:block/turret_base"
+    },
+    "facing=west,active=true": {
+      "model": "sbwturretblocks:block/turret_base"
+    }
+  }
+}

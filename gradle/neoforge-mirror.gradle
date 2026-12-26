@@ -1,0 +1,18 @@
+// Rewrite the NeoForged Maven host to its official ForgeCDN mirror when the
+// primary host is unreachable. Repositories added later by ModDevGradle are
+// covered by RepositoryHandler.all(...).
+import org.gradle.api.artifacts.repositories.MavenArtifactRepository
+
+def rewriteNeoForge = { repo ->
+    if (repo instanceof MavenArtifactRepository) {
+        def u = repo.url?.toString()
+        if (u != null && u.startsWith('https://maven.neoforged.net')) {
+            repo.url = u.replaceFirst('https://maven\\.neoforged\\.net', 'https://neoforged.forgecdn.net')
+        }
+    }
+}
+
+allprojects {
+    buildscript.repositories.all(rewriteNeoForge)
+    repositories.all(rewriteNeoForge)
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cn.sbwturretblocks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityShouldSaveMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "itemGroup.sbwturretblocks": "卓越前线：炮塔方块",
+  "block.sbwturretblocks.laser_tower_block": "激光防御塔（方块）",
+  "block.sbwturretblocks.hpj_11_block": "H/PJ-11近防炮（方块）",
+  "block.sbwturretblocks.waveforce_tower_block": "波能塔（方块）",
+  "block.sbwturretblocks.mk_42_block": "5''/54 Mk42（方块）",
+  "block.sbwturretblocks.mle_1934_block": "138.6mm50 Mle1934 R1938（方块）",
+  "block.sbwturretblocks.bl_132_block": "130mm/58 BL-132（方块）",
+  "block.sbwturretblocks.annihilator_block": "歼灭者能量炮（方块）",
+  "tooltip.sbwturretblocks.claim": "潜行 + 空手右键：认领炮塔并开关自动模式",
+  "tooltip.sbwturretblocks.pack": "潜行 + 撬棍右键：打包回卓越前线集装箱",
+  "tooltip.sbwturretblocks.logic": "方块形态保留原炮塔的索敌、开火和弹药/能量逻辑",
+  "message.sbwturretblocks.auto_on": "炮塔自动模式：已开启",
+  "message.sbwturretblocks.auto_off": "炮塔自动模式：已关闭",
+  "message.sbwturretblocks.not_owner": "你不是这座炮塔的所有者",
+  "tooltip.sbwturretblocks.resupply": "潜行 + 弹药右键：装填炮弹；潜行 + 能量物品右键：充能",
+  "message.sbwturretblocks.ammo_loaded": "已为炮塔装填炮弹",
+  "message.sbwturretblocks.energy_charged": "已为炮塔充能",
+  "tooltip.sbwturretblocks.crew": "不潜行 + 空手右键：乘坐并操控（有座位的型号）",
+  "message.sbwturretblocks.crew_aboard": "有乘员正在乘坐，无法打包炮塔"
+}

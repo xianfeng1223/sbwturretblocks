@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sbwturretblocks:item/waveforce_tower_block"
+  }
+}

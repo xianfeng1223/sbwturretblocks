@@ -1,0 +1,21 @@
+{
+  "itemGroup.sbwturretblocks": "Superb Warfare: Turret Blocks",
+  "block.sbwturretblocks.laser_tower_block": "Laser Defense Tower Block",
+  "block.sbwturretblocks.hpj_11_block": "H/PJ-11 CIWS Block",
+  "block.sbwturretblocks.waveforce_tower_block": "Waveforce Tower Block",
+  "block.sbwturretblocks.mk_42_block": "5''/54 Mk42 Block",
+  "block.sbwturretblocks.mle_1934_block": "138.6mm50 Mle1934 R1938 Block",
+  "block.sbwturretblocks.bl_132_block": "130mm/58 BL-132 Block",
+  "block.sbwturretblocks.annihilator_block": "Annihilator Energy Cannon Block",
+  "tooltip.sbwturretblocks.claim": "Sneak + empty hand: claim the turret and toggle auto mode",
+  "tooltip.sbwturretblocks.pack": "Sneak + crowbar: pack back into a Superb Warfare container",
+  "tooltip.sbwturretblocks.logic": "Keeps the original turret's targeting, firing, ammo and energy logic",
+  "message.sbwturretblocks.auto_on": "Turret auto mode: ON",
+  "message.sbwturretblocks.auto_off": "Turret auto mode: OFF",
+  "message.sbwturretblocks.not_owner": "You do not own this turret",
+  "tooltip.sbwturretblocks.resupply": "Sneak + ammo: load shells; sneak + energy item: charge",
+  "message.sbwturretblocks.ammo_loaded": "Turret ammunition loaded",
+  "message.sbwturretblocks.energy_charged": "Turret charged",
+  "tooltip.sbwturretblocks.crew": "Empty-hand right click (not sneaking): mount and operate (models with seats)",
+  "message.sbwturretblocks.crew_aboard": "Cannot pack the turret while a crew member is aboard"
+}

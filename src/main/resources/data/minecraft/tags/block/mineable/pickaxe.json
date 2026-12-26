@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "sbwturretblocks:laser_tower_block",
+    "sbwturretblocks:hpj_11_block",
+    "sbwturretblocks:waveforce_tower_block",
+    "sbwturretblocks:mk_42_block",
+    "sbwturretblocks:mle_1934_block",
+    "sbwturretblocks:bl_132_block",
+    "sbwturretblocks:annihilator_block"
+  ]
+}
